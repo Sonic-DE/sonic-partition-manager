@@ -128,7 +128,7 @@
 >Tenha cuidado e certifique-se de que o campo de texto <guilabel
 >Espaço livre antes</guilabel
 > realmente mostra <quote
->0 MiB</quote
+>0 GiB</quote
 > porque, caso contrário, poderá ser deixado algum espaço livre entre as partições que será desperdiçado. </para>
 
 	<para

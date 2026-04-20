@@ -128,7 +128,7 @@
 >Var noga med att försäkra dig om att textfältet <guilabel
 >Ledigt utrymme innan</guilabel
 > verkligen visar <quote
->0 MiB</quote
+>0 GiB</quote
 >, eftersom det annars kommer att finnas lite ledigt utrymme kvar mellan partitionerna som då är bortkastat. </para>
 
 	<para

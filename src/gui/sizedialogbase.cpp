@@ -75,6 +75,12 @@ SizeDialogBase::SizeDialogBase(QWidget* parent, Device& d, Partition& part, qint
 
 void SizeDialogBase::setupDialog()
 {
+    // The arrows step by the sector alignment, usually 1 MiB. In larger units that needs more than two decimals.
+    const int decimals = std::max(2, 3 * (static_cast<int>(preferredUnit()) - static_cast<int>(Capacity::Unit::MiB)));
+    dialogWidget().spinFreeBefore().setDecimals(decimals);
+    dialogWidget().spinFreeAfter().setDecimals(decimals);
+    dialogWidget().spinCapacity().setDecimals(decimals);
+
     dialogWidget().spinFreeBefore().setValue(sectorsToDialogUnit(device(), partition().firstSector() - minimumFirstSector()));
     dialogWidget().spinFreeAfter().setValue(sectorsToDialogUnit(device(), maximumLastSector() - partition().lastSector()));
 
@@ -139,14 +145,14 @@ void SizeDialogBase::setupConstraints()
     dialogWidget().partResizerWidget().setMaximumFirstSector(maximumFirstSector());
     dialogWidget().partResizerWidget().setMinimumLastSector(minimumLastSector());
 
-    const qint64 totalCapacity = sectorsToDialogUnit(device(), maximumLastSector() - minimumFirstSector() + 1);
+    const double totalCapacity = sectorsToDialogUnit(device(), maximumLastSector() - minimumFirstSector() + 1);
 
-    const qint64 minCapacity = sectorsToDialogUnit(device(), minimumLength());
-    const qint64 maxCapacity = sectorsToDialogUnit(device(), maximumLength());
+    const double minCapacity = sectorsToDialogUnit(device(), minimumLength());
+    const double maxCapacity = sectorsToDialogUnit(device(), maximumLength());
     dialogWidget().spinCapacity().setRange(minCapacity, maxCapacity);
     minCapacity > maxCapacity ? okButton->setEnabled(false) : okButton->setEnabled(true);
 
-    const qint64 maxFree = totalCapacity - minCapacity;
+    const double maxFree = totalCapacity - minCapacity;
 
     dialogWidget().spinFreeBefore().setRange(0, maxFree);
     dialogWidget().spinFreeAfter().setRange(0, maxFree);
@@ -351,7 +357,7 @@ void SizeDialogBase::onAlignToggled(bool align)
     const double capacityStep = align ? sectorsToDialogUnit(device(), PartitionAlignment::sectorAlignment(device())) : 1;
 
     dialogWidget().spinFreeBefore().setSingleStep(capacityStep);
-    dialogWidget().spinFreeBefore().setSingleStep(capacityStep);
+    dialogWidget().spinFreeAfter().setSingleStep(capacityStep);
     dialogWidget().spinCapacity().setSingleStep(capacityStep);
 
     // if align is on, turn off keyboard tracking for all spin boxes to avoid the two clashing

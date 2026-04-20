@@ -128,7 +128,7 @@
 >Zorg ervoor dat het veld <guilabel
 >Vorige vrije ruimte</guilabel
 > echt <quote
->0 MiB</quote
+>0 GiB</quote
 > toont omdat anders een klein beetje ruimte tussen de partities niet gebruikt wordt wat zonde is. </para>
 
 	<para

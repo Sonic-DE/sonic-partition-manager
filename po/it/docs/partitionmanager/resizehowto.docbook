@@ -128,7 +128,7 @@
 >Fa' attenzione a verificare che il campo di testo relativo allo <guilabel
 >Spazio libero prima</guilabel
 > indichi esattamente <quote
->0 MiB</quote
+>0 GiB</quote
 >, altrimenti rimarrà un po' di spazio libero fra le partizioni che andrà sprecato. </para>
 
 	<para

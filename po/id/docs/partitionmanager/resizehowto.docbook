@@ -128,7 +128,7 @@
 >Hati-hati untuk memastikan bahwa <guilabel
 >ruang kosong sebelum</guilabel
 > isian teks benar-benar menampilkan <quote
->0 MiB</quote
+>0 GiB</quote
 > karena jika tidak akan ada sedikit ruang kosong dibiarkan di antara partisi yang kemudian akan terbuang. </para>
 
 	<para

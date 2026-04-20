@@ -128,7 +128,7 @@
 >Achten Sie darauf, dass das Beschriftungsfeld <guilabel
 >Freier Speicherplatz davor</guilabel
 > den Wert <quote
->0 MiB</quote
+>0 GiB</quote
 > anzeigt, da andererseits ein kleiner Anteil des freien Speicherplatzes zwischen den Partitionen verschwendet wird. </para>
 
 	<para

@@ -128,7 +128,7 @@
 >Prepričajte se, da besedilno polje <guilabel
 >Prosti prostor pred</guilabel
 > res prikazuje <quote
->0 MiB</quote
+>0 GiB</quote
 >, ker bo drugače med particijami ostalo malo prostega prostora, ki bo nato izgubljen. </para>
 
 	<para

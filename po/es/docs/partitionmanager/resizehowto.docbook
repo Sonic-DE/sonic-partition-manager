@@ -128,7 +128,7 @@
 >Asegúrese de que el campo <guilabel
 >Espacio libre antes</guilabel
 > realmente muestra <quote
->0 MiB</quote
+>0 GiB</quote
 >, porque de otra forma dejará un pequeño espacio libre desperdiciado entre ambas particiones. </para>
 
 	<para

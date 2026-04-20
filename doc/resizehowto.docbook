@@ -85,7 +85,7 @@
 	</para>
 
 	<para>
-		Be careful to make sure that the <guilabel>Free space before</guilabel> text field really does show <quote>0 MiB</quote> because otherwise there will be a little free space left between the partitions that will then be wasted.
+		Be careful to make sure that the <guilabel>Free space before</guilabel> text field really does show <quote>0 GiB</quote> because otherwise there will be a little free space left between the partitions that will then be wasted.
 	</para>
 
 	<para>

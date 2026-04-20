@@ -142,7 +142,7 @@
 >Prenez soin de vous vérifier que le champ de texte <guilabel
 >Espace libre avant</guilabel
 > affiche réellement <quote
->0 Mio</quote
+>0 Gio</quote
 > car sinon, il resterait un petit espace libre entre les partitions qui serait alors gaspillé. </para>
 
 	<para
