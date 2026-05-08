@@ -482,20 +482,28 @@ msgstr "تەڭشەك…"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "راستلا ۋاز كېچەمسىز؟"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"ھازىر توختىتىش سانلىق مەلۇمات يوقىلىشى ياكى دىسكوۋوت خاتالىقىنى كەلتۈرۈپ "
+"چىقىرىشى مۇمكىن."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr ""
+msgid "Stop Running Operations"
+msgstr "ئىجرا بولۇۋاتقان مەشغۇلاتلارنى توختات"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr ""
+msgid "Stop Anyway"
+msgstr "شۇنداقتىمۇ توختات"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "ئىجرانى داۋاملاشتۇر"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -4014,3 +4022,7 @@ msgstr "ئىستونلار"
 #~ msgctxt "@item/plain filesystem name"
 #~ msgid "jfs"
 #~ msgstr "jfs"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "راستلا ۋاز كېچەمسىز؟"

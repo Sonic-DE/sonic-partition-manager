@@ -478,20 +478,28 @@ msgstr "Configurare..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Sigur renunțați?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Oprirea imediată poate provoca pierderi de date sau erori pe unitatea de "
+"stocare."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Anulează operațiile în curs"
+msgid "Stop Running Operations"
+msgstr "Oprește operațiile în curs"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Da, anulează operațiile"
+msgid "Stop Anyway"
+msgstr "Oprește oricum"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Continuă rularea"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5897,3 +5905,15 @@ msgstr "Coloane"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Partiție"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Sigur renunțați?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Anulează operațiile în curs"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Da, anulează operațiile"

@@ -484,20 +484,26 @@ msgstr "Configurando..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Deseja realmente cancelar?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Interromper agora pode causar perda de dados ou erros na unidade."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Cancelar operações em execução"
+msgid "Stop Running Operations"
+msgstr "Parar operações em execução"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Sim, cancelar operações"
+msgid "Stop Anyway"
+msgstr "Parar mesmo assim"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Manter em execução"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3607,3 +3613,15 @@ msgstr "Colunas"
 #~ msgctxt "@title:menu"
 #~ msgid "Device Toolbar"
 #~ msgstr "Barra de ferramentas do dispositivo"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Deseja realmente cancelar?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Cancelar operações em execução"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Sim, cancelar operações"

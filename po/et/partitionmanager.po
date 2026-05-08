@@ -483,20 +483,26 @@ msgstr "Loomine..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Kas tõesti loobuda?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Kohene peatamine võib põhjustada andmekadu või kettavigu."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Töötavate operatsioonide katkestamine"
+msgid "Stop Running Operations"
+msgstr "Töötavate operatsioonide peatamine"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Jah, katkesta"
+msgid "Stop Anyway"
+msgstr "Peata ikkagi"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Jätka tööd"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6238,3 +6244,15 @@ msgstr "Veerud"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Partitsioon"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Kas tõesti loobuda?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Töötavate operatsioonide katkestamine"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Jah, katkesta"

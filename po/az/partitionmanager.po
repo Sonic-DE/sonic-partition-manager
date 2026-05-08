@@ -477,20 +477,28 @@ msgstr "Ayarlanır..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Doğrudan ləğv etmək istəyirsiniz?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"İndi dayandırmaq verilənlərin itirilməsinə və ya disk xətalarına səbəb ola "
+"bilər."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "İşlək əməliyyatları ləğv etmək"
+msgid "Stop Running Operations"
+msgstr "İşlək əməliyyatları dayandırmaq"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Bəli, əməliyyat ləğv edilsin"
+msgid "Stop Anyway"
+msgstr "Yenə də dayandırılsın"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "İcra davam etsin"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3555,3 +3563,15 @@ msgstr "Sütunlar"
 #~ msgctxt "@label:listbox"
 #~ msgid "Partition &type:"
 #~ msgstr "Bölmənin &növü:"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Doğrudan ləğv etmək istəyirsiniz?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "İşlək əməliyyatları ləğv etmək"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Bəli, əməliyyat ləğv edilsin"

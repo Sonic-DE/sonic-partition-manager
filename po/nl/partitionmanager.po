@@ -481,20 +481,27 @@ msgstr "Aan het instellen..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Wilt u de operatie annuleren?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Nu stoppen kan de oorzaak zijn van verlies van gegevens of stationsfouten."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Breek de draaiende bewerking af"
+msgid "Stop Running Operations"
+msgstr "In uitvoering zijnde bewerkingen stoppen"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ja, breek de bewerking af"
+msgid "Stop Anyway"
+msgstr "In elk geval stoppen"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Actief blijven"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6213,3 +6220,15 @@ msgstr "Kolommen"
 #~ msgstr ""
 #~ "Apparaten aftasten met LibParted. Dit kan een crash veroorzaken of erg "
 #~ "lang duren. Lees de FAQ sectie in de handleiding voor details."
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Wilt u de operatie annuleren?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Breek de draaiende bewerking af"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ja, breek de bewerking af"

@@ -480,20 +480,27 @@ msgstr "Nastavování..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Přejete si opravdu přerušit?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Přerušení procesu v tuto chvíli může způsobit ztrátu dat nebo chyby disku."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Zrušit běžící operace"
+msgid "Stop Running Operations"
+msgstr "Zastavit běžící operace"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ano, zrušit operace"
+msgid "Stop Anyway"
+msgstr "Stejně zastavit"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Nechat běžet"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3529,3 +3536,15 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "Sloupce"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Přejete si opravdu přerušit?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Zrušit běžící operace"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ano, zrušit operace"

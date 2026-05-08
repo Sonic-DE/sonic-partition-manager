@@ -481,20 +481,28 @@ msgstr "Inizializzazione in corso..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Annullare le operazioni in corso?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Interrompere l'operazione ora potrebbe causare la perdita di dati o errori "
+"del disco fisso."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Annullamento delle operazioni in corso"
+msgid "Stop Running Operations"
+msgstr "Ferma l'esecuzione delle operazioni"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Sì, annulla le operazioni"
+msgid "Stop Anyway"
+msgstr "Ferma comunque"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Continua l'esecuzione"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6208,3 +6216,15 @@ msgstr "Colonne"
 #~ msgctxt "@item/plain disk label name"
 #~ msgid "unknown"
 #~ msgstr "sconosciuto"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Annullare le operazioni in corso?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Annullamento delle operazioni in corso"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Sì, annulla le operazioni"

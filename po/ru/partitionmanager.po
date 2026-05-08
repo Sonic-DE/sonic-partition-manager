@@ -490,20 +490,26 @@ msgstr "Идёт настройка..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Вы действительно хотите отменить?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "При остановке сейчас возможны потеря данных или ошибки диска."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Отмена выполняемой операции"
+msgid "Stop Running Operations"
+msgstr "Отмена выполняемых операций"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Да, отменить операции"
+msgid "Stop Anyway"
+msgstr "Всё равно остановить"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Продолжить выполнение"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5814,3 +5820,15 @@ msgstr "Столбцы"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Раздел"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Вы действительно хотите отменить?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Отмена выполняемой операции"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Да, отменить операции"

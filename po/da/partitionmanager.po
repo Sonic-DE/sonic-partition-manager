@@ -482,20 +482,26 @@ msgstr "Sætter op..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Vil du virkelig annullere?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Hvis du stopper nu, kan det medføre datatab eller fejl på drevet."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Annullér kørende handlinger"
+msgid "Stop Running Operations"
+msgstr "Stop kørende handlinger"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ja, annullér handlinger"
+msgid "Stop Anyway"
+msgstr "Stop alligevel"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Fortsæt kørslen"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6123,3 +6129,15 @@ msgstr "Kolonner"
 #~ msgctxt "@label:listbox"
 #~ msgid "S&ize:"
 #~ msgstr "Størr&else:"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Vil du virkelig annullere?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Annullér kørende handlinger"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ja, annullér handlinger"

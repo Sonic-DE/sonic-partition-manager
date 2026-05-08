@@ -496,20 +496,27 @@ msgstr "Подешавам..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Заиста желите да откажете?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Заустављање сада може да изазове губитак података или грешке на јединици."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Отказивање покренутих операција"
+msgid "Stop Running Operations"
+msgstr "Заустављање покренутих операција"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Да, откажи операције"
+msgid "Stop Anyway"
+msgstr "Ипак заустави"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Настави извршавање"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3668,3 +3675,15 @@ msgstr "Колоне"
 #~ msgctxt "@label:listbox"
 #~ msgid "Partition &type:"
 #~ msgstr "&Тип партиције:"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Заиста желите да откажете?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Отказивање покренутих операција"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Да, откажи операције"

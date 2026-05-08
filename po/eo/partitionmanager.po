@@ -478,20 +478,26 @@ msgstr "Agordi..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Ĉu vi vere volas nuligi?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Haltigo nun povas kaŭzi perdon de datumoj aŭ erarojn de la diskingo."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Nuligi Kurantajn Operaciojn"
+msgid "Stop Running Operations"
+msgstr "Haltigi Kurantajn Operaciojn"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Jes, Nuligi Operaciojn"
+msgid "Stop Anyway"
+msgstr "Tamen Haltigi"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Daŭrigi"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3524,3 +3530,15 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "Kolumnoj"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Ĉu vi vere volas nuligi?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Nuligi Kurantajn Operaciojn"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Jes, Nuligi Operaciojn"

@@ -481,20 +481,26 @@ msgstr "ਸੈੱਟ ਅੱਪ..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "ਕੀ ਤੁਸੀਂ ਰੱਦ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "ਹੁਣ ਰੋਕਣ ਨਾਲ ਡਾਟੇ ਦਾ ਨੁਕਸਾਨ ਹੋ ਸਕਦਾ ਹੈ ਜਾਂ ਡਰਾਇਵ ਗਲਤੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
+msgid "Stop Running Operations"
 msgstr "ਚੱਲ ਰਹੇ ਓਪਰੇਸ਼ਨ ਰੱਦ ਕਰੋ"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "ਹਾਂ, ਓਪਰੇਸ਼ਨ ਰੱਦ ਕਰ ਦਿਓ"
+msgid "Stop Anyway"
+msgstr "ਕਿਵੇਂ ਵੀ ਰੋਕੋ"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "ਚੱਲਦਾ ਰੱਖੋ"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5853,3 +5859,15 @@ msgstr "ਕਾਲਮ"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "ਪਾਰਟੀਸ਼ਨ"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "ਕੀ ਤੁਸੀਂ ਰੱਦ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "ਚੱਲ ਰਹੇ ਓਪਰੇਸ਼ਨ ਰੱਦ ਕਰੋ"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "ਹਾਂ, ਓਪਰੇਸ਼ਨ ਰੱਦ ਕਰ ਦਿਓ"

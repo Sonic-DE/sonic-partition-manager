@@ -479,20 +479,26 @@ msgstr "स्थापना..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "किं भवन्तः वास्तवमेव रद्दं कर्तुम् इच्छन्ति ?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "इदानीं स्थगनेन दत्तांशहानिः अथवा ड्राइव्-दोषाः भवितुम् अर्हन्ति ।"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Running Operations रद्दं कुर्वन्तु"
+msgid "Stop Running Operations"
+msgstr "प्रचलितानि संचालनानि स्थगयन्तु"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "आम्, संचालनं रद्दं कुर्वन्तु"
+msgid "Stop Anyway"
+msgstr "तथापि स्थगयन्तु"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "चालनं निरन्तरं कुर्वन्तु"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3503,3 +3509,15 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "स्तम्भाः"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "किं भवन्तः वास्तवमेव रद्दं कर्तुम् इच्छन्ति ?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Running Operations रद्दं कुर्वन्तु"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "आम्, संचालनं रद्दं कुर्वन्तु"

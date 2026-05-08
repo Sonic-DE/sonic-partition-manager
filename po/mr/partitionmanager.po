@@ -482,20 +482,26 @@ msgstr ""
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr ""
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "आता थांबवल्यास डेटा गमावला जाऊ शकतो किंवा ड्राइव्ह त्रुटी येऊ शकतात."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr ""
+msgid "Stop Running Operations"
+msgstr "चालू क्रिया थांबवा"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr ""
+msgid "Stop Anyway"
+msgstr "तरीही थांबवा"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "चालू ठेवा"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format

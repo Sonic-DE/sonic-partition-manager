@@ -485,20 +485,27 @@ msgstr "Mempersiapkan..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Apakah Anda benar-benar ingin membatalkan?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Berhenti sekarang dapat menyebabkan kehilangan data atau galat pada drive."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Batalkan Operasi Berjalan"
+msgid "Stop Running Operations"
+msgstr "Hentikan Operasi Berjalan"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ya, Batalkan Operasi"
+msgid "Stop Anyway"
+msgstr "Tetap Hentikan"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Terus Jalankan"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5938,3 +5945,15 @@ msgstr "Kolom"
 
 #~ msgid "Machine:"
 #~ msgstr "Mesin:"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Apakah Anda benar-benar ingin membatalkan?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Batalkan Operasi Berjalan"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ya, Batalkan Operasi"

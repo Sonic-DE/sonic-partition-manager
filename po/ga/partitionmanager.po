@@ -475,20 +475,28 @@ msgstr "Socraigh..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
+msgid "Stopping now may cause data loss or drive errors."
 msgstr ""
+"D'fhéadfadh stopadh anois cailliúint sonraí nó earráidí tiomántáin a chur "
+"faoi deara."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr ""
+msgid "Stop Running Operations"
+msgstr "Stop na hoibríochtaí atá ar siúl"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr ""
+msgid "Stop Anyway"
+msgstr "Stop mar sin féin"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Lean ar aghaidh"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format

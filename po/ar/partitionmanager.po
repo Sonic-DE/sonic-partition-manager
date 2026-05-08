@@ -479,20 +479,26 @@ msgstr "يُعدّ..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "أتود حقًّا الإلغاء؟"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "التوقف الآن قد يسبب خسارة للبيانات وأخطاء في القرص"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "ألغ العمليات التي تعمل"
+msgid "Stop Running Operations"
+msgstr "إيقاف العمليات الجارية"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "نعم، ألغِ العمليات"
+msgid "Stop Anyway"
+msgstr "توقف على أي حال"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "أبقِه يعمل"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5191,3 +5197,15 @@ msgstr "الأعمدة"
 #~ msgctxt "@info:credit"
 #~ msgid "(c) 2008, 2009, 2010, 2011 Volker Lanz"
 #~ msgstr "(c) 2008, 2009, 2010, 2011 Volker Lanz"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "أتود حقًّا الإلغاء؟"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "ألغ العمليات التي تعمل"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "نعم، ألغِ العمليات"

@@ -482,20 +482,26 @@ msgstr "Ayarlanıyor…"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "İptal etmeyi gerçekten istiyor musunuz?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Şimdi durdurmak veri kaybına veya sürücü hatalarına neden olabilir."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Süren İşlemleri İptal Et?"
+msgid "Stop Running Operations"
+msgstr "Süren İşlemleri Durdur"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Evet, İşlemleri İptal Et"
+msgid "Stop Anyway"
+msgstr "Yine de Durdur"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Çalışmayı Sürdür"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3554,3 +3560,15 @@ msgstr "Sütunlar"
 
 #~ msgid "Units"
 #~ msgstr "Birimler"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "İptal etmeyi gerçekten istiyor musunuz?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Süren İşlemleri İptal Et?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Evet, İşlemleri İptal Et"

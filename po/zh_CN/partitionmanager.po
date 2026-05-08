@@ -478,20 +478,26 @@ msgstr "正在进行设置..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "您确定要取消吗？"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "现在停止可能导致数据丢失或驱动器错误。"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "取消正在执行的操作"
+msgid "Stop Running Operations"
+msgstr "停止正在执行的操作"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "是的，取消操作"
+msgid "Stop Anyway"
+msgstr "强制停止"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "保持运行"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3461,3 +3467,15 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "列"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "您确定要取消吗？"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "取消正在执行的操作"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "是的，取消操作"

@@ -534,20 +534,27 @@ msgstr ""
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
+msgid "Stopping now may cause data loss or drive errors."
 msgstr ""
+"Zaustavljanje sada može uzrokovati gubitak podataka ili pogreške na pogonu."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr ""
+msgid "Stop Running Operations"
+msgstr "Zaustavljanje pokrenutih operacija"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr ""
+msgid "Stop Anyway"
+msgstr "Svejedno zaustavi"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Nastavi izvođenje"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format

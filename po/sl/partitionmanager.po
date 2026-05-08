@@ -483,20 +483,26 @@ msgstr "Nastavljanje …"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Ali res želite preklicati?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Če zdaj ustavite, lahko pride do izgube podatkov ali napak na disku."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Prekliči opravila v teku"
+msgid "Stop Running Operations"
+msgstr "Zaustavi opravila v teku"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Da, prekliči opravila"
+msgid "Stop Anyway"
+msgstr "Kljub temu ustavi"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Nadaljuj z delom"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6068,3 +6074,15 @@ msgstr "Stolpci"
 #~ msgctxt "@info:credit"
 #~ msgid "(c) 2008, 2009, 2010, 2011 Volker Lanz"
 #~ msgstr "(c) 2008, 2009, 2010, 2011 Volker Lanz"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Ali res želite preklicati?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Prekliči opravila v teku"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Da, prekliči opravila"

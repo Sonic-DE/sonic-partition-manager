@@ -491,20 +491,28 @@ msgstr "Configuration..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Voulez-vous vraiment annuler ?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Une annulation maintenant peut provoquer une perte de données ou des erreurs "
+"sur le disque."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
+msgid "Stop Running Operations"
 msgstr "Annuler les opérations en cours d'exécution"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Oui, annuler ces opérations"
+msgid "Stop Anyway"
+msgstr "Arrête malgré tout"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Maintenir en cours d'exécution"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6205,3 +6213,15 @@ msgstr "Colonnes"
 #~ msgctxt "@title:window"
 #~ msgid "Hide Menu Bar"
 #~ msgstr "Cacher la barre de menus"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Voulez-vous vraiment annuler ?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Annuler les opérations en cours d'exécution"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Oui, annuler ces opérations"

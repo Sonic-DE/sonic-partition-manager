@@ -480,20 +480,26 @@ msgstr "Eraikitzen…"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Bertan behera utzi nahi duzu benetan?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Orain gelditzeak datu-galera edo unitate-erroreak eragin ditzake."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Bertan behera utzi martxan dauden eragiketak"
+msgid "Stop Running Operations"
+msgstr "Gelditu martxan dauden eragiketak"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Bai, utzi eragiketak"
+msgid "Stop Anyway"
+msgstr "Gelditu hala ere"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Jarraitu martxan"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3592,3 +3598,15 @@ msgstr "Zutabeak"
 #~ msgctxt "@title:menu"
 #~ msgid "Device Toolbar"
 #~ msgstr "Gailuen tresna-barra"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Bertan behera utzi nahi duzu benetan?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Bertan behera utzi martxan dauden eragiketak"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Bai, utzi eragiketak"

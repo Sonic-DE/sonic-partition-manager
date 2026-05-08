@@ -474,20 +474,26 @@ msgstr ""
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Tu vermente vole cancellar?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Stoppar ora pote causar perdita de datos o errores del disco."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr ""
+msgid "Stop Running Operations"
+msgstr "Stoppar operationes in execution"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr ""
+msgid "Stop Anyway"
+msgstr "Stoppar totevia"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Continuar le execution"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3419,3 +3425,7 @@ msgstr "Columnas"
 
 #~ msgid "Units"
 #~ msgstr "Unitates"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Tu vermente vole cancellar?"

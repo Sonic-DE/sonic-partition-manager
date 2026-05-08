@@ -482,20 +482,27 @@ msgstr "Valmistellaan…"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Haluatko varmasti perua?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Pysäyttäminen nyt voi johtaa tietojen menettämiseen tai levyvirheisiin."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Peru käynnissä olevat toimenpiteet"
+msgid "Stop Running Operations"
+msgstr "Pysäytä käynnissä olevat toimenpiteet"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Kyllä, peru toimenpiteet"
+msgid "Stop Anyway"
+msgstr "Pysäytä silti"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Pidä käynnissä"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5640,3 +5647,15 @@ msgstr "Sarakkeet"
 #~ msgctxt "@title:window"
 #~ msgid "Destroy All Data on Device?"
 #~ msgstr "Tuhotaanko laitteelta kaikki data?"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Haluatko varmasti perua?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Peru käynnissä olevat toimenpiteet"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Kyllä, peru toimenpiteet"

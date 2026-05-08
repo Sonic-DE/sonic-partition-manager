@@ -482,20 +482,28 @@ msgstr "Einrichten ..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Möchten Sie wirklich abbrechen?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Ein Abbruch an dieser Stelle kann zu Datenverlust oder Laufwerksfehlern "
+"führen."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Laufende Operationen abbrechen"
+msgid "Stop Running Operations"
+msgstr "Laufende Vorgänge beenden"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ja, Operationen abbrechen"
+msgid "Stop Anyway"
+msgstr "Trotzdem anhalten"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Laufen lassen"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6495,3 +6503,15 @@ msgstr "Spalten"
 
 #~ msgid "Clearing list of operations."
 #~ msgstr "Liste der Operationen wird gelöscht"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Möchten Sie wirklich abbrechen?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Laufende Operationen abbrechen"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ja, Operationen abbrechen"

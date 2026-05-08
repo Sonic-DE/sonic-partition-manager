@@ -480,20 +480,26 @@ msgstr "Sāk darbu..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Vai tiešām vēlaties atcelt?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Apturēšana šobrīd var izraisīt datu zudumu vai diska kļūdas."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Atcelt uzsāktās darbības"
+msgid "Stop Running Operations"
+msgstr "Apturēt uzsāktās darbības"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Jā, atcelt darbības"
+msgid "Stop Anyway"
+msgstr "Tomēr apturēt"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Turpināt izpildi"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -5948,3 +5954,15 @@ msgstr "Kolonnas"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Sadaļa"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Vai tiešām vēlaties atcelt?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Atcelt uzsāktās darbības"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Jā, atcelt darbības"

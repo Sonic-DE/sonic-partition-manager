@@ -478,22 +478,27 @@ msgstr "&მორგება..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "ნამდვილად გსურთ ამ ამოცანის გაუქმება?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"ახლა გაჩერებას მონაცემების დაკარგვა, ან დისკის შეცდომების გამოწვევა შეუძლია."
 
 #: gui/applyprogressdialog.cpp:191
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title:window"
-#| msgid "Stop Running Operations"
+#, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
+msgid "Stop Running Operations"
 msgstr "გაშვებული ოპერაციების გაჩერება"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "დიახ, ყველა ოპერაციის გაუქმება"
+msgid "Stop Anyway"
+msgstr "მაინც გაჩერება"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "გაშვების გაგრძელება"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3523,20 +3528,6 @@ msgctxt "@title:menu"
 msgid "Columns"
 msgstr "სვეტები"
 
-#~ msgctxt "@info"
-#~ msgid "Stopping now may cause data loss or drive errors."
-#~ msgstr ""
-#~ "ახლა გაჩერებას მონაცემების დაკარგვა, ან დისკის შეცდომების გამოწვევა "
-#~ "შეუძლია."
-
-#~ msgctxt "@action:button"
-#~ msgid "Stop Anyway"
-#~ msgstr "მაინც გაჩერება"
-
-#~ msgctxt "@action:button"
-#~ msgid "Keep Running"
-#~ msgstr "გაშვების გაგრძელება"
-
 #~ msgctxt "@action:inmenu"
 #~ msgid "Take Ownership"
 #~ msgstr "მფლობელობის აღება"
@@ -3631,3 +3622,11 @@ msgstr "სვეტები"
 
 #~ msgid "Partition Label:"
 #~ msgstr "დანაყოფის ჭდე:"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "ნამდვილად გსურთ ამ ამოცანის გაუქმება?"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "დიახ, ყველა ოპერაციის გაუქმება"

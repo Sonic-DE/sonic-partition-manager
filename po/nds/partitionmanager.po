@@ -495,20 +495,26 @@ msgstr "Bi to inrichten..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Wullt Du redig afbreken?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Wenn Du nu anhöllst, kann dat Datenverlust oder Loopwarkfehlers geven."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Lopen Akschonen afbreken"
+msgid "Stop Running Operations"
+msgstr "Lopen Akschonen anhollen"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Jo, Akschonen afbreken"
+msgid "Stop Anyway"
+msgstr "Liekers anhollen"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Wiederlopen laten"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6041,3 +6047,15 @@ msgstr "Striepen"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Partitschoon"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Wullt Du redig afbreken?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Lopen Akschonen afbreken"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Jo, Akschonen afbreken"

@@ -477,20 +477,26 @@ msgstr "की स्थापना..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "क्या आप सचमुच रद्द करना चाहते हैं?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "अभी रोकने से डेटा की हानि या ड्राइव त्रुटियाँ हो सकती हैं।"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "चल रहे ऑपरेशन रद्द करें"
+msgid "Stop Running Operations"
+msgstr "चल रहे ऑपरेशन रोकें"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "हां, परिचालन रद्द करें"
+msgid "Stop Anyway"
+msgstr "फिर भी रोकें"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "चलने दें"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3503,3 +3509,15 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "कॉलम"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "क्या आप सचमुच रद्द करना चाहते हैं?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "चल रहे ऑपरेशन रद्द करें"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "हां, परिचालन रद्द करें"

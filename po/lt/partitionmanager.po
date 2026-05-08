@@ -483,20 +483,27 @@ msgstr "Nustatomas..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Ar tikrai norite nutraukti?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Sustabdžius dabar, gali būti prarasti duomenys arba atsirasti disko klaidų."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Nutraukti vykdomas operacijas"
+msgid "Stop Running Operations"
+msgstr "Stabdyti vykdomas operacijas"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Taip, nutraukti operacijas"
+msgid "Stop Anyway"
+msgstr "Vis tiek stabdyti"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Tęsti vykdymą"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3537,3 +3544,15 @@ msgstr "Stulpeliai"
 #~ msgctxt "@title:menu"
 #~ msgid "Device Toolbar"
 #~ msgstr "Įrenginio įrankinė"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Ar tikrai norite nutraukti?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Nutraukti vykdomas operacijas"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Taip, nutraukti operacijas"

@@ -477,20 +477,26 @@ msgstr "הגדרה…"
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "לבטל?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "עצירה כעת עלולה לגרום לאובדן נתונים או לשגיאות בכונן."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "ביטול פעולות שרצות"
+msgid "Stop Running Operations"
+msgstr "לעצור את הפעולות שרצות כרגע"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "כן, לבטל את הפעולות"
+msgid "Stop Anyway"
+msgstr "לעצור בכל זאת"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "להמשיך לפעול"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -3512,3 +3518,15 @@ msgstr "עמודות"
 #~ msgctxt "@label"
 #~ msgid "Use cylinder based alignment (Windows XP compatible)"
 #~ msgstr "להשתמש ביישור מבוסס גלילים (תואם Windows XP)"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "לבטל?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "ביטול פעולות שרצות"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "כן, לבטל את הפעולות"

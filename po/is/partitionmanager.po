@@ -482,20 +482,26 @@ msgstr "Set upp..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Viltu í alvörunni hætta við?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Ef stöðvað er núna gæti það valdið gagnatapi eða villum á drifinu."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Hætta við aðgerðir í gangi"
+msgid "Stop Running Operations"
+msgstr "Stöðva aðgerðir í gangi"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Já, hætta við aðgerðir"
+msgid "Stop Anyway"
+msgstr "Stöðva samt"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Halda áfram keyrslu"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -4708,3 +4714,15 @@ msgstr "Dálkar"
 #~ msgctxt "@item/plain filesystem name"
 #~ msgid "jfs"
 #~ msgstr "jfs"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Viltu í alvörunni hætta við?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Hætta við aðgerðir í gangi"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Já, hætta við aðgerðir"

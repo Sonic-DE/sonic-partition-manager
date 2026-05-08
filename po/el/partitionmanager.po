@@ -483,20 +483,28 @@ msgstr "Ρύθμιση..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Επιθυμείτε πραγματικά την ακύρωση;"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Η διακοπή τώρα μπορεί να προκαλέσει απώλεια δεδομένων ή σφάλματα στη μονάδα "
+"δίσκου."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Ακύρωση εκτελούμενων ενεργειών"
+msgid "Stop Running Operations"
+msgstr "Διακοπή εκτελούμενων ενεργειών"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Ναι, ακύρωση ενεργειών"
+msgid "Stop Anyway"
+msgstr "Διακοπή ούτως ή άλλως"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Συνέχιση εκτέλεσης"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6233,3 +6241,15 @@ msgstr "Στήλες"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Κατάτμηση"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Επιθυμείτε πραγματικά την ακύρωση;"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Ακύρωση εκτελούμενων ενεργειών"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Ναι, ακύρωση ενεργειών"

@@ -481,20 +481,26 @@ msgstr "Ustawianie..."
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
-msgid "Do you really want to cancel?"
-msgstr "Czy na pewno chcesz zaniechać?"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr "Zatrzymanie teraz może spowodować utratę danych lub błędy napędu."
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@title:window"
-msgid "Cancel Running Operations"
-msgstr "Porzuć wykonywanie działań"
+msgid "Stop Running Operations"
+msgstr "Zatrzymaj wykonywanie działań"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
-msgid "Yes, Cancel Operations"
-msgstr "Tak, porzuć działania"
+msgid "Stop Anyway"
+msgstr "Zatrzymaj mimo to"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Kontynuuj wykonywanie"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -6202,3 +6208,15 @@ msgstr "Kolumny"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Partycja"
+
+#~ msgctxt "@info"
+#~ msgid "Do you really want to cancel?"
+#~ msgstr "Czy na pewno chcesz zaniechać?"
+
+#~ msgctxt "@title:window"
+#~ msgid "Cancel Running Operations"
+#~ msgstr "Porzuć wykonywanie działań"
+
+#~ msgctxt "@action:button"
+#~ msgid "Yes, Cancel Operations"
+#~ msgstr "Tak, porzuć działania"
