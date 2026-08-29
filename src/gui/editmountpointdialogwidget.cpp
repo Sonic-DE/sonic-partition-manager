@@ -37,7 +37,7 @@ EditMountPointDialogWidget::EditMountPointDialogWidget(QWidget* parent, Partitio
         m_deviceNode = luksFs->mapperName();
     }
     labelName().setText(m_deviceNode);
-    labelType().setText(partition().fileSystem().name());
+    labelType().setText(partition().fileSystem().untranslatedName());
 
     bool entryFound = false;
     editPath().setEditable(true);
@@ -56,14 +56,19 @@ EditMountPointDialogWidget::EditMountPointDialogWidget(QWidget* parent, Partitio
         QString fsName;
         switch (type) {
         case FileSystem::Type::LinuxSwap:
+        case FileSystem::Type::FreeBSDSwap:
             fsName = QStringLiteral("swap");
             break;
+        case FileSystem::Type::ReiserFS:
+            fsName = QStringLiteral("reiserfs");
+            break;
+        case FileSystem::Type::Fat12:
         case FileSystem::Type::Fat16:
         case FileSystem::Type::Fat32:
             fsName = QStringLiteral("vfat");
             break;
         default:
-            fsName = partition().fileSystem().name({QStringLiteral("C")});
+            fsName = partition().fileSystem().untranslatedName();
         }
 
         m_fstabEntries.push_back(FstabEntry(m_deviceNode, QString(), fsName, QString()));

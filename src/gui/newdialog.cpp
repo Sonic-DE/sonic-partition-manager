@@ -98,7 +98,7 @@ void NewDialog::setupDialog()
     dialogWidget().editPassphrase().hide();
 
     if (device().type() == Device::Type::LVM_Device) {
-        dialogWidget().comboFileSystem().removeItem(dialogWidget().comboFileSystem().findText(QStringLiteral("lvm2 pv")));
+        dialogWidget().comboFileSystem().removeItem(dialogWidget().comboFileSystem().findText(FileSystem::nameForType(FileSystem::Type::Lvm2_PV)));
     }
 
 
@@ -116,25 +116,24 @@ void NewDialog::setupDialog()
     onFilesystemChanged(dialogWidget().comboFileSystem().currentIndex());
 
     auto showPermissionsGroup = [this] {
-        const QString currText = dialogWidget().comboFileSystem().currentText();
-        const bool enablePosixPermission = QList<QString>({
-                QStringLiteral("bcachefs"),
-                QStringLiteral("btrfs"),
-                QStringLiteral("ext2"),
-                QStringLiteral("ext3"),
-                QStringLiteral("ext4"),
-                QStringLiteral("f2fs"),
-                QStringLiteral("hfsplus"),
-                QStringLiteral("jfs"),
-                QStringLiteral("minix"),
-                QStringLiteral("ocfs2"),
-                QStringLiteral("reiserfs"),
-                QStringLiteral("reiser4"),
-                QStringLiteral("udf"),
-                QStringLiteral("xfs"),
-                QStringLiteral("zfs"),}
-            ).contains(currText);
-        if (enablePosixPermission) {
+        const QList<FileSystem::Type> typesWithPermissions = {
+            FileSystem::Type::Bcachefs,
+            FileSystem::Type::Btrfs,
+            FileSystem::Type::Ext2,
+            FileSystem::Type::Ext3,
+            FileSystem::Type::Ext4,
+            FileSystem::Type::F2fs,
+            FileSystem::Type::HfsPlus,
+            FileSystem::Type::Jfs,
+            FileSystem::Type::Minix,
+            FileSystem::Type::Ocfs2,
+            FileSystem::Type::ReiserFS,
+            FileSystem::Type::Reiser4,
+            FileSystem::Type::Udf,
+            FileSystem::Type::Xfs,
+            FileSystem::Type::Zfs,
+        };
+        if (typesWithPermissions.contains(FileSystem::typeForName(dialogWidget().comboFileSystem().currentText()))) {
             dialogWidget().showPosixPermissions();
         } else {
             dialogWidget().hidePosixPermissions();
