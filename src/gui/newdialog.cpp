@@ -238,15 +238,23 @@ void NewDialog::onFilesystemChanged(int idx)
 {
     updateFileSystem(FileSystem::typeForName(dialogWidget().comboFileSystem().itemText(idx)));
 
+    m_IsValidPassword = true;
     setupConstraints();
     updateOkButtonStatus();
 
-    const FileSystem* fs = FileSystemFactory::create(FileSystem::typeForName(dialogWidget().comboFileSystem().currentText()), -1, -1, -1, -1, QString());
-    dialogWidget().m_EditLabel->setMaxLength(fs->maxLabelLength());
-    dialogWidget().m_EditLabel->setValidator(fs->labelValidator(dialogWidget().m_EditLabel));
+    const FileSystem& fs = partition().fileSystem();
+    dialogWidget().m_EditLabel->setMaxLength(fs.maxLabelLength());
+    dialogWidget().m_EditLabel->setValidator(fs.labelValidator(dialogWidget().m_EditLabel));
 
     updateSpinCapacity(partition().length());
     dialogWidget().partResizerWidget().update();
+
+    // The encryption box stays checked while it is hidden for a file system that can't be encrypted.
+    const bool doEncrypt = dialogWidget().checkBoxEncrypt().isChecked() && FS::luks::canEncryptType(fs.type());
+    PartitionRole::Roles r = partition().roles().roles();
+    r.setFlag(PartitionRole::Luks, doEncrypt);
+    partition().setRoles(PartitionRole(r));
+    dialogWidget().checkBoxLuks2().setVisible(doEncrypt);
 
     updateHideAndShow();
 }
@@ -293,6 +301,9 @@ void NewDialog::updateHideAndShow()
     } else {
         dialogWidget().label().setReadOnly(false);
         dialogWidget().noSetLabel().setVisible(false);
+        // Changing the role or file system creates a new file system without the label.
+        if (dialogWidget().label().hasAcceptableInput())
+            onLabelChanged(dialogWidget().label().text());
     }
     if (FileSystemFactory::map()[FileSystem::Type::Luks]->supportCreate() && FS::luks::canEncryptType(FileSystem::typeForName(dialogWidget().comboFileSystem().currentText())) && !partition().roles().has(PartitionRole::Extended))
     {
