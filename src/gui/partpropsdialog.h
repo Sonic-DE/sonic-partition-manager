@@ -45,6 +45,7 @@ public:
     QString newLabel() const;
     PartitionTable::Flags newFlags() const;
     FileSystem::Type newFileSystemType() const;
+    QVariantMap clusterSizeFeatures() const;
     bool forceRecreate() const {
         return m_ForceRecreate;    /**< @return true if user wants to recreate the FileSystem on the Partition */
     }
@@ -93,12 +94,16 @@ protected:
         m_ForceRecreate = b;
     }
 
+    bool willFormat() const;
     void updatePartitionFileSystem();
 
 protected:
     void setDirty(void *unused = nullptr);
     void onFilesystemChanged(int idx);
     void onRecreate(int);
+    void onClusterSizeChanged();
+    void onClusterSizeUserChanged();
+    void rebuildClusterSizeChoices(bool keepSelection);
 
 private:
     // m_Device and m_Partition cannot be const because the PartResizerWidget takes
@@ -109,10 +114,14 @@ private:
     // m_Partition is also not a reference because we want to be able to change it and
     // forget the changes if the user cancels the dialog
     Partition m_Partition;
+    const FileSystem::Type m_OldFileSystemType;
     bool m_WarnFileSystemChange;
     PartPropsWidget* m_DialogWidget;
     bool m_ReadOnly;
     bool m_ForceRecreate;
+    bool m_IsValidClusterSize;
+    bool m_ClusterSizeSupported;
+    qint64 m_CurrentClusterSize;
 
     QDialogButtonBox* dialogButtonBox;
     QPushButton* okButton;
