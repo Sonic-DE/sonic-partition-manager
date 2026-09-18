@@ -23,12 +23,16 @@
 
 #include <QComboBox>
 #include <QFontDatabase>
+#include <QFrame>
 #include <QtGlobal>
 #include <QLineEdit>
 #include <QLocale>
 #include <QPalette>
 #include <QPushButton>
+#include <QScreen>
+#include <QScrollArea>
 #include <QSignalBlocker>
+#include <QStyle>
 #include <QVariant>
 
 #include <KConfigGroup>
@@ -60,8 +64,12 @@ PartPropsDialog::PartPropsDialog(QWidget* parent, Device& d, Partition& p)
 {
     mainLayout = new QVBoxLayout(this);
     setLayout(mainLayout);
-    mainLayout->addWidget(&dialogWidget());
-    mainLayout->setSizeConstraint(QLayout::SetMinimumSize);
+
+    QScrollArea* scrollArea = new QScrollArea(this);
+    scrollArea->setWidget(&dialogWidget());
+    scrollArea->setWidgetResizable(true);
+    scrollArea->setFrameShape(QFrame::NoFrame);
+    mainLayout->addWidget(scrollArea);
 
     setWindowTitle(xi18nc("@title:window", "Partition properties: <filename>%1</filename>", partition().deviceNode()));
 
@@ -206,7 +214,28 @@ void PartPropsDialog::setupDialog()
 
     updateHideAndShow();
 
-    resize(sizeHint());
+    // QScrollArea limits its size hint, so add up the hints of what is in the dialog.
+    const QMargins margins = mainLayout->contentsMargins();
+    const QSize content = dialogWidget().sizeHint();
+    const QSize buttons = dialogButtonBox->sizeHint();
+    int width = qMax(content.width(), buttons.width()) + margins.left() + margins.right();
+    int height = content.height() + mainLayout->spacing() + buttons.height() + margins.top() + margins.bottom();
+
+    if (const QScreen* scr = screen()) {
+        const QRect avail = scr->availableGeometry();
+
+        const int maxWidth = avail.width() - 100;
+        if (width > maxWidth)
+            width = maxWidth;
+
+        const int maxHeight = avail.height() - 100;
+        if (height > maxHeight) {
+            height = maxHeight;
+            width += style()->pixelMetric(QStyle::PM_ScrollBarExtent);
+        }
+    }
+
+    resize(width, height);
 }
 
 void PartPropsDialog::setupFlagsList()
