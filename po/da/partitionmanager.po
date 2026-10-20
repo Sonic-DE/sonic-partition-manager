@@ -2165,6 +2165,12 @@ msgctxt "@info device should be inside of /dev"
 msgid "Unrecognized device \"%1\" "
 msgstr ""
 
+#: gui/mainwindow.cpp:1458
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error opening device"
+msgstr "Fejl ved åbning af enhed"
+
 #: gui/mainwindow.cpp:1467
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info the partition is NOT a device path, just a number"

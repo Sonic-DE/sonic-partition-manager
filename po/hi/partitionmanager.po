@@ -2152,6 +2152,12 @@ msgctxt "@info device should be inside of /dev"
 msgid "Unrecognized device \"%1\" "
 msgstr "अपरिचित डिवाइस \"%1\""
 
+#: gui/mainwindow.cpp:1458
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error opening device"
+msgstr "उपकरण खोलने में त्रुटि"
+
 #: gui/mainwindow.cpp:1467
 #, kde-kuit-format
 msgctxt "@info device should be inside of /dev"
